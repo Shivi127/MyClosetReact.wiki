@@ -13,7 +13,7 @@ This command will create a database with the name DB_Name if it doesn't already 
 ## To make a collection
 `db.createCollection('CollectionName')`
 
-##To upload a file using mongo import (Remember you need to be out of the shell to use this)
+### To upload a file using mongo import (Remember you need to be out of the shell to use this)
 `mongoimport --host <Primary-Cluster-Address> --db <DB_Name> --type json --file <FileName> --jsonArray --authenticationDatabase admin --ssl --username <UserName> --password <Password>`
 
 <Primary-CLuster-Address can be found when you click on the cluster name, followed by primary cluster>
